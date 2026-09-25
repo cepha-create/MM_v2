@@ -1,0 +1,674 @@
+[
+  {
+    "strand": "Numbers",
+    "sub_strand": "Whole Numbers",
+    "objective": "By the end of the sub-strand, the learner should be able to use place value and total value of digits up to millions in real life",
+    "ordering": 1,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Whole Numbers",
+    "objective": "By the end of the sub-strand, the learner should be able to use numbers up to millions in symbols in real life",
+    "ordering": 2,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Whole Numbers",
+    "objective": "By the end of the sub-strand, the learner should be able to read and write numbers up to 100,000 in words in real life",
+    "ordering": 3,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Whole Numbers",
+    "objective": "By the end of the sub-strand, the learner should be able to order numbers up to 100,000 in real-life situations",
+    "ordering": 4,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Whole Numbers",
+    "objective": "By the end of the sub-strand, the learner should be able to round off numbers up to 100,000 to the nearest thousand in different situations",
+    "ordering": 5,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Whole Numbers",
+    "objective": "By the end of the sub-strand, the learner should be able to apply squares of whole numbers up to 100 in different situations",
+    "ordering": 6,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Whole Numbers",
+    "objective": "By the end of the sub-strand, the learner should be able to apply square roots of perfect squares up to 10,000 in different situations",
+    "ordering": 7,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Multiplication",
+    "objective": "By the end of the sub-strand, the learner should be able to multiply up to a 4-digit number by a 2-digit number in real-life situations",
+    "ordering": 8,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Multiplication",
+    "objective": "By the end of the sub-strand, the learner should be able to estimate products by rounding off numbers being multiplied to the nearest ten in real-life situations",
+    "ordering": 9,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Multiplication",
+    "objective": "By the end of the sub-strand, the learner should be able to make patterns involving multiplication of numbers not exceeding 1,000 in different situations",
+    "ordering": 10,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Multiplication",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of multiplication in real life",
+    "ordering": 11,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Division",
+    "objective": "By the end of the sub-strand, the learner should be able to divide up to a 4-digit number by up to a 3-digit number where the dividend is greater than the divisor in real -life situations",
+    "ordering": 12,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Division",
+    "objective": "By the end of the sub-strand, the learner should be able to estimate quotients by rounding off the dividend and divisor to the nearest ten in real-life situations",
+    "ordering": 13,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Division",
+    "objective": "By the end of the sub-strand, the learner should be able to perform combined operations involving addition, subtraction, multiplication and division up to 3-digit number",
+    "ordering": 14,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Division",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of division of whole numbers in real life",
+    "ordering": 15,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Fractions",
+    "objective": "By the end of the sub-strand, the learner should be able to add fractions using LCM in different situations",
+    "ordering": 16,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Fractions",
+    "objective": "By the end of the sub-strand, the learner should be able to subtract fractions using LCM in different situations",
+    "ordering": 17,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Fractions",
+    "objective": "By the end of the sub-strand, the learner should be able to add mixed numbers in different situations",
+    "ordering": 18,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Fractions",
+    "objective": "By the end of the sub-strand, the learner should be able to subtract mixed numbers in different situations",
+    "ordering": 19,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Fractions",
+    "objective": "By the end of the sub-strand, the learner should be able to identify reciprocal of proper fractions up to a 2-digit number in different situations",
+    "ordering": 20,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Fractions",
+    "objective": "By the end of the sub-strand, the learner should be able to work out squares of fractions with a numerator of one digit and denominator of a 2-digit number in",
+    "ordering": 21,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Fractions",
+    "objective": "By the end of the sub-strand, the learner should be able to express a fraction as a percentage in different situations",
+    "ordering": 22,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Fractions",
+    "objective": "By the end of the sub-strand, the learner should be able to convert percentage to fractions in different situations",
+    "ordering": 23,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Fractions",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of fractions in real life. • change fractions to equivalent fractions with denominator 100 through multiplication, • identify a percentage as a fraction with denominator 100, • work with peers on how to change fractions to percentages and vice versa, • play digital games involving fractions",
+    "ordering": 24,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to identify decimals up to ten thousandths in different situations",
+    "ordering": 25,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to round off decimals up to 3 decimal places in different situations",
+    "ordering": 26,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to convert decimals to fractions and fractions to decimals in different situations",
+    "ordering": 27,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to convert decimals to percentages and percentages to decimals in different situations",
+    "ordering": 28,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to add decimals up to 4-decimal places in different situations",
+    "ordering": 29,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to subtract decimals up to 4- decimal places in different situations",
+    "ordering": 30,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of decimals in real-life situations",
+    "ordering": 31,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Inequalities",
+    "objective": "By the end of the sub-strand, the learner should be able to form simple inequalities in one unknown involving real-life situations",
+    "ordering": 32,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Inequalities",
+    "objective": "By the end of the sub-strand, the learner should be able to simplify inequalities in one unknown involving real- life situations",
+    "ordering": 33,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Inequalities",
+    "objective": "By the end of the sub-strand, the learner should be able to solve simple inequalities in one unknown involving real-life situations",
+    "ordering": 34,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Inequalities",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of inequalities in real-life situations",
+    "ordering": 35,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Length",
+    "objective": "By the end of the sub-strand, the learner should be able to use the millimetre (mm) as a unit of measuring length in different situations",
+    "ordering": 36,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Length",
+    "objective": "By the end of the sub-strand, the learner should be able to establish the relationship between the millimetre and centimetre in different situations",
+    "ordering": 37,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Length",
+    "objective": "By the end of the sub-strand, the learner should be able to convert centimetres and millimetres to millimetres in different situations",
+    "ordering": 38,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Length",
+    "objective": "By the end of the sub-strand, the learner should be able to add centimetres and millimetres in different situations",
+    "ordering": 39,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Length",
+    "objective": "By the end of the sub-strand, the learner should be able to subtract centimetres and millimetres in different situations",
+    "ordering": 40,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Length",
+    "objective": "By the end of the sub-strand, the learner should be able to multiply centimetres and millimetres by whole",
+    "ordering": 41,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Length",
+    "objective": "By the end of the sub-strand, the learner should be able to divide centimetres and millimetres by whole numbers in real-life situations",
+    "ordering": 42,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Length",
+    "objective": "By the end of the sub-strand, the learner should be able to determine the circumference of a circle practically",
+    "ordering": 43,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Length",
+    "objective": "By the end of the sub-strand, the learner should be able to identify the relationship between circumference and diameter in different situations",
+    "ordering": 44,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Length",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of length in real-life situations. diameter and radius of a circle practically, • measure the circumference of a circle practically, • divide circumference by diameter to get pi (π), • play games involving length in centimetres and millimetres using digital devices or other resources",
+    "ordering": 45,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Area",
+    "objective": "By the end of the sub-strand, the learner should be able to work out area of triangles in square centimetres (cm2)",
+    "ordering": 46,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Area",
+    "objective": "By the end of the sub-strand, the learner should be able to work out area of combined shapes involving squares, rectangles and triangles in icm2",
+    "ordering": 47,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Area",
+    "objective": "By the end of the sub-strand, the learner should be able to estimate the area of circles by counting squares",
+    "ordering": 48,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Area",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate the use of cm2 in working out area in real life",
+    "ordering": 49,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Capacity",
+    "objective": "By the end of the sub-strand, the learner should be able to identify the relationship among cubic centimetres (cm3), millilitres and litres in real life",
+    "ordering": 50,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Capacity",
+    "objective": "By the end of the sub-strand, the learner should be able to convert litres to millilitres in different situations",
+    "ordering": 51,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Capacity",
+    "objective": "By the end of the sub-strand, the learner should be able to convert capacity in millilitres to litres in different situations",
+    "ordering": 52,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Capacity",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of cm3 and litres in measuring capacity in real life",
+    "ordering": 53,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Mass",
+    "objective": "By the end of the sub-strand, the learner should be able to identify the tonne as a unit for measuring mass in real life",
+    "ordering": 54,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Mass",
+    "objective": "By the end of the sub-strand, the learner should be able to identify items measured in tonnes in real life",
+    "ordering": 55,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Mass",
+    "objective": "By the end of the sub-strand, the learner should be able to identify the relationship between the kilogramme and the tonne",
+    "ordering": 56,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Mass",
+    "objective": "By the end of the sub-strand, the learner should be able to estimate mass in tonnes in different situations",
+    "ordering": 57,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Mass",
+    "objective": "By the end of the sub-strand, the learner should be able to convert kilogrammes to tonnes and tonnes to kilogrammes in real- life situations",
+    "ordering": 58,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Mass",
+    "objective": "By the end of the sub-strand, the learner should be able to add tonnes and kilogrammes in real life situations",
+    "ordering": 59,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Mass",
+    "objective": "By the end of the sub-strand, the learner should be able to subtract tonnes and kilogrames in real-life situations",
+    "ordering": 60,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Mass",
+    "objective": "By the end of the sub-strand, the learner should be able to multiply tonnes and kilogrammes by whole numbers in real-life situations",
+    "ordering": 61,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Mass",
+    "objective": "By the end of the sub-strand, the learner should be able to divide tonnes and kilogrammes by whole numbers in real-life situations",
+    "ordering": 62,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurement",
+    "sub_strand": "Mass",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of the kilogramme and tonne in measuring mass. kilogrammes using different operations involving addition, subtraction, multiplication and division. • use digital weighing machines to measure mass of different items",
+    "ordering": 63,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Time",
+    "objective": "By the end of the sub-strand, the learner should be able to identify time in a.m. and p.m. in day-to-day life experiences",
+    "ordering": 64,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Time",
+    "objective": "By the end of the sub-strand, the learner should be able to write time in a.m. and p.m. in day-to-day life",
+    "ordering": 65,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Time",
+    "objective": "By the end of the sub-strand, the learner should be able to relate time in a.m. and p.m. to the 24h clock system",
+    "ordering": 66,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Time",
+    "objective": "By the end of the sub-strand, the learner should be able to convert time from 12h to 24h and 24h to 12h system",
+    "ordering": 67,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Time",
+    "objective": "By the end of the sub-strand, the learner should be able to interpret travel timetable in different situations",
+    "ordering": 68,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Time",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of time in both 12h and 24h systems",
+    "ordering": 69,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Money",
+    "objective": "By the end of the sub-strand, the learner should be able to prepare simple budget in different situations",
+    "ordering": 70,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Money",
+    "objective": "By the end of the sub-strand, the learner should be able to determine buying and selling prices of different items in the community",
+    "ordering": 71,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Money",
+    "objective": "By the end of the sub-strand, the learner should be able to work out profit from sales of different items in the community",
+    "ordering": 72,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Money",
+    "objective": "By the end of the sub-strand, the learner should be able to calculate loss realised from sales of different items in the community",
+    "ordering": 73,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Money",
+    "objective": "By the end of the sub-strand, the learner should be able to identify types of taxes in different situations",
+    "ordering": 74,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Money",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of money in real-life situations",
+    "ordering": 75,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Lines",
+    "objective": "By the end of the sub-strand, the learner should be able to draw parallel lines in different situations",
+    "ordering": 76,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Lines",
+    "objective": "By the end of the sub-strand, the learner should be able to bisect lines by construction",
+    "ordering": 77,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Lines",
+    "objective": "By the end of the sub-strand, the learner should be able to construct perpendicular lines in different situations",
+    "ordering": 78,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Lines",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of lines in daily life",
+    "ordering": 79,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Angles",
+    "objective": "By the end of the sub-strand, the learner should be able to identify angles on a straight line at a point in different situations",
+    "ordering": 80,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Angles",
+    "objective": "By the end of the sub-strand, the learner should be able to measure angles on a straight line at a point in different situations",
+    "ordering": 81,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Angles",
+    "objective": "By the end of the sub-strand, the learner should be able to work out sum of angles on a straight line in different situations",
+    "ordering": 82,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Angles",
+    "objective": "By the end of the sub-strand, the learner should be able to determine the sum of angles in rectangles and triangle s",
+    "ordering": 83,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Angles",
+    "objective": "By the end of the sub-strand, the learner should be able to construct equilateral, right- angled and isosceles triangles",
+    "ordering": 84,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Angles",
+    "objective": "By the end of the sub-strand, the learner should be able to measure the interior angles of equilateral, right-angled and isosceles triangles",
+    "ordering": 85,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Angles",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of angles in real life",
+    "ordering": 86,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "3-D Objects",
+    "objective": "By the end of the sub-strand, the learner should be able to identify vertices, faces and edges in cuboids and cubes in different situations",
+    "ordering": 87,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "3-D Objects",
+    "objective": "By the end of the sub-strand, the learner should be able to identify faces and edges of cylinders in different situations",
+    "ordering": 88,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "3-D Objects",
+    "objective": "By the end of the sub-strand, the learner should be able to describe plane figures in 3-D objects in the environment",
+    "ordering": 89,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "3-D Objects",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of 3-D objects in real life",
+    "ordering": 90,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Data Handling",
+    "sub_strand": "Bar Graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to draw a frequency table of real-life situation data",
+    "ordering": 91,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Data Handling",
+    "sub_strand": "Bar Graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to represent data from real- life situations using pictographs",
+    "ordering": 92,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Data Handling",
+    "sub_strand": "Bar Graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to represent data from real- life situation through piling",
+    "ordering": 93,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Data Handling",
+    "sub_strand": "Bar Graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to represent data from real- life situations using bar graphs",
+    "ordering": 94,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Data Handling",
+    "sub_strand": "Bar Graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to interpret information from bar graphs",
+    "ordering": 95,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  },
+  {
+    "strand": "Data Handling",
+    "sub_strand": "Bar Graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate use of bar graphs in real life",
+    "ordering": 96,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-6-designs/"
+  }
+]

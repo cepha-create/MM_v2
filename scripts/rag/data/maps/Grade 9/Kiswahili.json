@@ -1,0 +1,1717 @@
+[
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza na Kujibu Mjadala",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vipengele vya kuzingatia katika kusikiliza mjadala",
+    "ordering": 1,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza na Kujibu Mjadala",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vipengele vya kuzingatia katika kuchangia mjadala",
+    "ordering": 2,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza na Kujibu Mjadala",
+    "objective": "By the end of the sub-strand, the learner should be able to kushiriki mjadala kwa kuzingatia vipengele vifaavyo katika kusikiliza na kuchangia mijadala",
+    "ordering": 3,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza na Kujibu Mjadala",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia kushiriki katika mijadala ya miktadha mbalimbali",
+    "ordering": 4,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kina Sauti /b/ na /mb/",
+    "objective": "By the end of the sub-strand, the learner should be able to kutamka sauti /b/ na /mb/ ipasavyo ili kuzitofautisha kimatamshi",
+    "ordering": 5,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kina Sauti /b/ na /mb/",
+    "objective": "By the end of the sub-strand, the learner should be able to kutamka vitanzandimi vyenye sauti /b/ na /mb/ ipasavyo",
+    "ordering": 6,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kina Sauti /b/ na /mb/",
+    "objective": "By the end of the sub-strand, the learner should be able to kuunda vitanzandimi vyepesi vyenye sauti /b/ na /mb/",
+    "ordering": 7,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kina Sauti /b/ na /mb/",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia matamshi bora ya sauti /b/ na /mb/ katika mazungumzo ya kawaida",
+    "ordering": 8,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Semi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya tashbihi, sitiari na methali ili kuzipambanua",
+    "ordering": 9,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Semi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua tashbihi, sitiari na methali katika matini ya fasihi simulizi",
+    "ordering": 10,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Semi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza matumizi ya tashbihi, sitiari na methali katika matini ya fasihi simulizi",
+    "ordering": 11,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Semi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia tashbihi, sitiari na methali katika uwasilishaji wa tungo za fasihi simulizi",
+    "ordering": 12,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Semi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia matumizi ya tashbihi, sitiari na methali katika tungo za fasihi simulizi",
+    "ordering": 13,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Semi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya vitendawili na nahau ili kuipambanua",
+    "ordering": 14,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Semi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vitendawili na nahau katika matini",
+    "ordering": 15,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Semi",
+    "objective": "By the end of the sub-strand, the learner should be able to kufafanua umuhimu wa vitendawili na nahau katika fasihi simulizi",
+    "ordering": 16,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Semi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia nahau ipasavyo katika mawasiliano",
+    "ordering": 17,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Semi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuwasilisha vitendawili kwa kuzingatia vipengele vya uwasilishaji wake",
+    "ordering": 18,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Semi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia matumizi ya nahau na uwasilishaji wa vitendawili katika tungo za fasihi",
+    "ordering": 19,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Ufahamu wa Kusikiliza",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya ufahamu wa kusikiliza",
+    "ordering": 20,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Ufahamu wa Kusikiliza",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili kanuni za ufahamu wa kusikiliza",
+    "ordering": 21,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Ufahamu wa Kusikiliza",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili vipengele vya ufahamu wa kusikiliza",
+    "ordering": 22,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Ufahamu wa Kusikiliza",
+    "objective": "By the end of the sub-strand, the learner should be able to kushiriki katika ufahamu wa kusikiliza akizingatia vipengele vyake",
+    "ordering": 23,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Ufahamu wa Kusikiliza",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia kushiriki katika kusikiliza kwa ufahamu ili kukuza stadi ya kusikiliza",
+    "ordering": 24,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kufasiri",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya kusikiliza kwa kufasiri ili kuibanisha",
+    "ordering": 25,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kufasiri",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza msimamo na mielekeo kuhusu ujumbe wa matini ya kusikiliza",
+    "ordering": 26,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kufasiri",
+    "objective": "By the end of the sub-strand, the learner should be able to kulinganisha misimamo na mielekeo ya ujumbe wa matini aliyosikiliza na ile ya jamii yake kuhusu suala husika",
+    "ordering": 27,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kufasiri",
+    "objective": "By the end of the sub-strand, the learner should be able to kujenga mazoea ya kutambua msimamo",
+    "ordering": 28,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kutathmini",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya kusikiliza kwa kutathmini ili kuibainisha",
+    "ordering": 29,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kutathmini",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili vipengele vya kuzingatia katika kusikiliza kwa kutathmini",
+    "ordering": 30,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kutathmini",
+    "objective": "By the end of the sub-strand, the learner should be able to kutathmini ujumbe wa mzungumzaji",
+    "ordering": 31,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kutathmini",
+    "objective": "By the end of the sub-strand, the learner should be able to kutathmini mtazamo wa msemaji kuhusu anachokizungumzia",
+    "ordering": 32,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kutathmini",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya msamiati kama ulivyotumiwa katika matini aliyosikiliza",
+    "ordering": 33,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kutathmini",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia kushiriki katika kusikiliza kwa",
+    "ordering": 34,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kutathmini",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya kusikiliza kwa kutathmini",
+    "ordering": 35,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kutathmini",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili vipengele vya kuzingatia katika kutathmini mazungumzo",
+    "ordering": 36,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kutathmini",
+    "objective": "By the end of the sub-strand, the learner should be able to kusikiliza mazungumzo na kuyatathmini kwa kuzingatia vipengele vifaavyo",
+    "ordering": 37,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kutathmini",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia kutathmini mazungumzo ili kuimarisha mawasiliano",
+    "ordering": 38,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Uzungumzaji wa Kushawishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya uzungumzaji wa kushawishi ili kuupambanua",
+    "ordering": 39,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Uzungumzaji wa Kushawishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kubainisha miktadha ya uzungumzaji wa kushawishi",
+    "ordering": 40,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Uzungumzaji wa Kushawishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili vipengele vya kuzingatia katika uzungumzaji wa kushawishi",
+    "ordering": 41,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Uzungumzaji wa Kushawishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kufanya mazungumzo ya kushawishi akizingatia vipengele vya uzungumzaji wa kushawishi",
+    "ordering": 42,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Uzungumzaji wa Kushawishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kujenga mazoea ya kuwasilisha hoja kwa mazungumzo yanayoshawishi hadhira",
+    "ordering": 43,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kina Sauti /j/ na /nj/",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua sauti /j/ na /nj/ katika maneno",
+    "ordering": 44,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kina Sauti /j/ na /nj/",
+    "objective": "By the end of the sub-strand, the learner should be able to kutamka maneno yenye sauti /j/ na /nj/ ipasavyo",
+    "ordering": 45,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kina Sauti /j/ na /nj/",
+    "objective": "By the end of the sub-strand, the learner should be able to kubuni vitanzandimi vinavyohusisha sauti / j /na /nj/",
+    "ordering": 46,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Kusikiliza kwa Kina Sauti /j/ na /nj/",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia matamshi bora ya sauti /j/ na /nj/ ili kufanikisha mawasiliano",
+    "ordering": 47,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Malumbano ya utani",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya malumbano ya utani kama kipera cha mazungumzo",
+    "ordering": 48,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Malumbano ya utani",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili sifa za malumbano ya utani",
+    "ordering": 49,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Malumbano ya utani",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vipengele vya uwasilishaji wa malumbano ya utani",
+    "ordering": 50,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Malumbano ya utani",
+    "objective": "By the end of the sub-strand, the learner should be able to kuwasilisha malumbano ya utani kwa kuzingatia vipengele vifaavyo vya uwasilishaji",
+    "ordering": 51,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Malumbano ya utani",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia uwasilishaji wa malumbano ya utani kwa kuzingatia vipengele vya kimsingi katika uwasilishaji",
+    "ordering": 52,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Ufahamu wa Kusikiliza Matini ya kusikiliza",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza habari katika matini ya kusikiliza",
+    "ordering": 53,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Ufahamu wa Kusikiliza Matini ya kusikiliza",
+    "objective": "By the end of the sub-strand, the learner should be able to kukadiria maana ya msamiati mahususi na vifungu katika matini ya kusikiliza",
+    "ordering": 54,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Ufahamu wa Kusikiliza Matini ya kusikiliza",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchanganua mitazamo na maoni katika matini ya kusikiliza",
+    "ordering": 55,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Ufahamu wa Kusikiliza Matini ya kusikiliza",
+    "objective": "By the end of the sub-strand, the learner should be able to kufurahia kusikiliza matini za kusikiliza ili kupata habari mahususi",
+    "ordering": 56,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya mawaidha ili kuipambanua",
+    "ordering": 57,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili ujumbe na sifa za mawaidha ya kifasihi",
+    "ordering": 58,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza vipengele vya uwasilishaji wa mawaidha",
+    "ordering": 59,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua washiriki katika mawaidha ya fasihi simulizi",
+    "ordering": 60,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchambua sifa za washiriki katika mawaidha ya fasihi simulizi",
+    "ordering": 61,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kuwasilisha mawaidha kwa kuzingatia vipengele vifaavyo vya uwasilishaji",
+    "ordering": 62,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vipengele vya lugha vinavyotumika katika mawaidha",
+    "ordering": 63,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili umuhimu wa vipengele vya lugha vinavyotumika katika mawaidha",
+    "ordering": 64,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili ishara zifaazo katika kutoa mawaidha",
+    "ordering": 65,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusikiliza na Kuzungumza",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kutoa mawaidha kwa kuzingatia vipengele mbalimbali vya lugha ya mawaidha na ishara zifaazo",
+    "ordering": 66,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu Kifungu cha Simulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kudondoa habari mahususi katika kifungu cha simulizi",
+    "ordering": 67,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu Kifungu cha Simulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kupanga matukio yanavyofuatana katika kifungu cha simulizi",
+    "ordering": 68,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu Kifungu cha Simulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kufanya utabiri na ufasiri kutokana na kifungu cha simulizi",
+    "ordering": 69,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu Kifungu cha Simulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya msamiati kama ulivyotumiwa katika kifungu cha simulizi",
+    "ordering": 70,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu Kifungu cha Simulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia kujibu maswali ya ufahamu ili kukuza uelewa wa habari",
+    "ordering": 71,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Mapana Matini ya kujichagulia",
+    "objective": "By the end of the sub-strand, the learner should be able to kufafanua ujumbe wa matini aliyosoma",
+    "ordering": 72,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Mapana Matini ya kujichagulia",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua msamiati uliotumiwa katika matini ya kujichagulia",
+    "ordering": 73,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Mapana Matini ya kujichagulia",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia ipasavyo msamiati unaotokana na matini aliyosoma",
+    "ordering": 74,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Mapana Matini ya kujichagulia",
+    "objective": "By the end of the sub-strand, the learner should be able to kujenga mazoea ya kusoma matini mbalimbali za kujichagulia",
+    "ordering": 75,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Mapana Matini ya kujichagulia",
+    "objective": "By the end of the sub-strand, the learner should be able to kuteua matini ya kusoma ya kiwango chake",
+    "ordering": 76,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Mapana Matini ya kujichagulia",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza ujumbe katika matini ya kujichagulia",
+    "ordering": 77,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Mapana Matini ya kujichagulia",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua maana ya msamiati na matumizi mengine ya lugha katika matini ya kujichagulia",
+    "ordering": 78,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Mapana Matini ya kujichagulia",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia msamiati aliojifunza ipasavyo katika sentensi",
+    "ordering": 79,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Mapana Matini ya kujichagulia",
+    "objective": "By the end of the sub-strand, the learner should be able to kufurahia kusoma matini ya kujichagulia ili kujenga ufasaha wa lugha",
+    "ordering": 80,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya shairi ili kulitofautisha na tungo nyingine",
+    "ordering": 81,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili sifa za ushairi kama utanzu wa fasihi andishi",
+    "ordering": 82,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza sifa za ushairi katika shairi",
+    "ordering": 83,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kufurahia kuchambua ushairi kama utungo wa fasihi",
+    "ordering": 84,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya maudhui na dhamira katika fasihi",
+    "ordering": 85,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili maudhui na dhamira katika shairi",
+    "ordering": 86,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchambua shairi kwa kuzingatia maudhui na dhamira",
+    "ordering": 87,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia usomaji wa kina wa mashairi ili kupata ujumbe wake",
+    "ordering": 88,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya mandhari katika fasihi",
+    "ordering": 89,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua mandhari mbalimbali katika shairi",
+    "ordering": 90,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza umuhimu wa mandhari katika shairi",
+    "ordering": 91,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kufafanua vipengele vya muundo katika shairi",
+    "ordering": 92,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchambua shairi kwa kuzingatia mandhari na muundo",
+    "ordering": 93,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia nafasi ya mandhari na muundo katika shairi",
+    "ordering": 94,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya wahusika katika fasihi",
+    "ordering": 95,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua wahusika katika shairi",
+    "ordering": 96,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili sifa za wahusika katika shairi",
+    "ordering": 97,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchambua shairi kwa kuzingatia sifa za wahusika",
+    "ordering": 98,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi",
+    "objective": "By the end of the sub-strand, the learner should be able to kujenga mazoea ya kuchambua wahusika katika mashairi ili kuimarisha uwazaji wa kina",
+    "ordering": 99,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufasaha",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vipengele vya kuzingatia katika kusoma kwa ufasaha",
+    "ordering": 100,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufasaha",
+    "objective": "By the end of the sub-strand, the learner should be able to kusoma kifungu cha nathari akizingatia matamshi bora",
+    "ordering": 101,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufasaha",
+    "objective": "By the end of the sub-strand, the learner should be able to kusoma kifungu cha nathari akizingatia kasi ifaayo",
+    "ordering": 102,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufasaha",
+    "objective": "By the end of the sub-strand, the learner should be able to kusoma kifungu cha nathari akizingatia kiwango kifaacho cha sauti",
+    "ordering": 103,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufasaha",
+    "objective": "By the end of the sub-strand, the learner should be able to kusoma kifungu cha nathari akizingatia ishara za mwili zifaazo",
+    "ordering": 104,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufasaha",
+    "objective": "By the end of the sub-strand, the learner should be able to kujenga mazoea ya kusoma kwa ufasaha ili kufanikisha mawasiliano",
+    "ordering": 105,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufasaha",
+    "objective": "By the end of the sub-strand, the learner should be able to kusoma kifungu kwa kuzingatia matamshi bora",
+    "ordering": 106,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufasaha",
+    "objective": "By the end of the sub-strand, the learner should be able to kusoma kifungu kwa kasi ifaayo",
+    "ordering": 107,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufasaha",
+    "objective": "By the end of the sub-strand, the learner should be able to kusoma kifungu kwa kutumia sauti ipasavyo",
+    "ordering": 108,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufasaha",
+    "objective": "By the end of the sub-strand, the learner should be able to kusoma kifungu kwa kuambatanisha ishara zifaazo",
+    "ordering": 109,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufasaha",
+    "objective": "By the end of the sub-strand, the learner should be able to kujenga mazoea ya kusoma vifungu kwa kuzingatia vipengele vya usomaji matini ufaao ili kufanikisha mawasiliano",
+    "ordering": 110,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu",
+    "objective": "By the end of the sub-strand, the learner should be able to kudondoa habari mahususi katika kifungu cha ufahamu",
+    "ordering": 111,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu",
+    "objective": "By the end of the sub-strand, the learner should be able to kufanya utabiri na ufasiri kutokana na kifungu cha ufahamu",
+    "ordering": 112,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya msamiati kulingana na kifungu cha ufahamu",
+    "ordering": 113,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia kusoma kwa ufahamu ili kukuza uelewa wa habari",
+    "ordering": 114,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Ufupisho",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya ufupisho ili kuupambanua",
+    "ordering": 115,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Ufupisho",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili vipengele vya ufupisho wa kifungu",
+    "ordering": 116,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Ufupisho",
+    "objective": "By the end of the sub-strand, the learner should be able to kufupisha kifungu akizingatia vipengele vya ufupisho",
+    "ordering": 117,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Ufupisho",
+    "objective": "By the end of the sub-strand, the learner should be able to kujenga mazoea ya kuwasiliana kwa maelezo mafupi",
+    "ordering": 118,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Ufupisho",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili vipengele vya kuzingatia katika ufupisho wa habari katika matini",
+    "ordering": 119,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Ufupisho",
+    "objective": "By the end of the sub-strand, the learner should be able to kuandika ufupisho wa habari kwa kuzingatia vipengele vifaavyo",
+    "ordering": 120,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Ufupisho",
+    "objective": "By the end of the sub-strand, the learner should be able to kufurahia kufupisha habari kwa usahihi katika miktadha mbalimbali",
+    "ordering": 121,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu Kifungu cha kushawishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kudondoa habari mahususi katika kifungu cha kushawishi",
+    "ordering": 122,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu Kifungu cha kushawishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana za maneno kama yalivyotumiwa katika kifungu cha kushawishi",
+    "ordering": 123,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu Kifungu cha kushawishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia usomaji wa kifungu cha kushawishi ili kukuza hamu ya ujifunzaji",
+    "ordering": 124,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi Mbinu za lugha",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua mbinu za lugha katika fasihi",
+    "ordering": 125,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi Mbinu za lugha",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchanganua matumizi ya lugha katika mashairi",
+    "ordering": 126,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi Mbinu za lugha",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia mbinu mbalimbali za lugha katika mashairi",
+    "ordering": 127,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi Mbinu za lugha",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchambua shairi kwa kuzingatia mbinu mbalimbali za lugha",
+    "ordering": 128,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Kina Ushairi Mbinu za lugha",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia matumizi ya lugha katika ushairi",
+    "ordering": 129,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu Kifungu cha mjadala",
+    "objective": "By the end of the sub-strand, the learner should be able to kudondoa habari mahususi katika kifungu cha mjadala",
+    "ordering": 130,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu Kifungu cha mjadala",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya msamiati na vifungu kama vilivyotumiwa katika kifungu cha mjadala",
+    "ordering": 131,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu Kifungu cha mjadala",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchanganua mitazamo katika kifungu cha mjadala",
+    "ordering": 132,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kusoma",
+    "sub_strand": "Kusoma kwa Ufahamu Kifungu cha mjadala",
+    "objective": "By the end of the sub-strand, the learner should be able to kufurahia kusoma kwa ufahamu ili kukuza uelewa wa habari",
+    "ordering": 133,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Viakifishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua alama ya koloni na semi koloni katika matini",
+    "ordering": 134,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Viakifishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza matumizi ya koloni na semi koloni katika matini",
+    "ordering": 135,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Viakifishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia alama ya koloni na semi koloni ipasavyo katika matini",
+    "ordering": 136,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Viakifishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kufurahia matumizi yafaayo ya alama ya koloni na semi koloni katika matini mbalimbali",
+    "ordering": 137,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Viakifishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua matumizi ya mabano na kistari kifupi katika matini",
+    "ordering": 138,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Viakifishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia mabano na kistari kifupi ipasavyo katika matini",
+    "ordering": 139,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Viakifishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kujenga mazoea ya kutumia ipasavyo mabano na kistari kifupi katika matini ili kufanikisha mawasiliano",
+    "ordering": 140,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kiuamilifu Barua ya kirafiki",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua ujumbe unaoafiki katika kujibu barua ya kirafiki",
+    "ordering": 141,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kiuamilifu Barua ya kirafiki",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza lugha inayofaa katika kujibu barua ya kirafiki",
+    "ordering": 142,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kiuamilifu Barua ya kirafiki",
+    "objective": "By the end of the sub-strand, the learner should be able to kufafanua muundo unaofaa katika kujibu barua ya kirafiki",
+    "ordering": 143,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kiuamilifu Barua ya kirafiki",
+    "objective": "By the end of the sub-strand, the learner should be able to kujibu barua ya kirafiki akizingatia ujumbe, lugha na muundo ufaao",
+    "ordering": 144,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kiuamilifu Barua ya kirafiki",
+    "objective": "By the end of the sub-strand, the learner should be able to kujenga mazoea ya kujibu barua ya kirafiki katika maisha ya kila siku",
+    "ordering": 145,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Masimulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vipengele vya kufafanulia ujumbe wa insha ya masimulizi",
+    "ordering": 146,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Masimulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kufafanua ujumbe wa insha ya masimulizi kupitia kwa utangulizi, kiini na hitimisho",
+    "ordering": 147,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Masimulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kufafanua ujumbe wa insha ya masimulizi kupitia kwa wahusika",
+    "ordering": 148,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Masimulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuandika insha ya masimulizi kwa kuzingatia ujumbe na muundo ufaao",
+    "ordering": 149,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Masimulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kufurahia kufafanua ujumbe wa insha ya kusimulia ili kufanikisha maelezo",
+    "ordering": 150,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Masimulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya lugha ya kitamathali, matendo ya wahusika na mandhari ili kuibanisha",
+    "ordering": 151,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Masimulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili lugha ya kitamathali, matendo ya wahusika na mandhari katika insha ya masimulizi",
+    "ordering": 152,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Masimulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuandika insha ya masimulizi akizingatia lugha ya kitamathali, matendo ya wahusika na mandhari",
+    "ordering": 153,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Masimulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kufurahia kuandika insha za masimulizi akizingatia lugha ya kitamathali, matendo ya wahusika na uchoraji wa mandhari ufaao ili kufanikisha mawasiliano",
+    "ordering": 154,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Masimulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vipengele vya ukuzaji wa wazo baina ya aya za insha ya masimulizi",
+    "ordering": 155,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Masimulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza ukuzaji wa wazo baina ya aya za insha ya masimulizi",
+    "ordering": 156,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Masimulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuandika insha ya masimulizi inayozingatia ukuzaji wa wazo baina ya aya",
+    "ordering": 157,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Masimulizi",
+    "objective": "By the end of the sub-strand, the learner should be able to kufurahia kuandika insha za masimulizi zinazozingatia ukuzaji wa wazo baina ya aya ili kufanikisha mawasiliano",
+    "ordering": 158,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kiuamilifu Shajara",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya shajara",
+    "ordering": 159,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kiuamilifu Shajara",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili vipengele vya shajara",
+    "ordering": 160,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kiuamilifu Shajara",
+    "objective": "By the end of the sub-strand, the learner should be able to kuandika shajara akizingatia vipengele vyake",
+    "ordering": 161,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kiuamilifu Shajara",
+    "objective": "By the end of the sub-strand, the learner should be able to kuonea fahari matumizi ya shajara katika maisha ya kila siku",
+    "ordering": 162,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kiuamilifu Shajara",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili umuhimu wa shajara",
+    "ordering": 163,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kiuamilifu Shajara",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza aina za shajara ili kuzibainisha",
+    "ordering": 164,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kiuamilifu Shajara",
+    "objective": "By the end of the sub-strand, the learner should be able to kuandika aina za shajara akizingatia vipengele vyake",
+    "ordering": 165,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Methali",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya insha za methali ili kuipambanua",
+    "ordering": 166,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Methali",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili vipengele vya insha ya methali",
+    "ordering": 167,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Methali",
+    "objective": "By the end of the sub-strand, the learner should be able to kuandika insha ya methali kwa kuzingatia vipengele vya uandishi husika",
+    "ordering": 168,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Methali",
+    "objective": "By the end of the sub-strand, the learner should be able to kufurahia kufasiri methali na kuziandikia insha zinazoafiki ili kujenga ubunifu",
+    "ordering": 169,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Maelezo",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua lugha inayoathiri hisia mbalimbali katika insha ya maelezo",
+    "ordering": 170,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Maelezo",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili umuhimu wa kutumia lugha inayoathiri hisia mbalimbali katika insha ya maelezo",
+    "ordering": 171,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Maelezo",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia ipasavyo lugha inayoathiri hisia mbalimbali katika kuandika insha ya maelezo",
+    "ordering": 172,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Maelezo",
+    "objective": "By the end of the sub-strand, the learner should be able to kufurahia kuandika insha yenye maelezo yanayojenga picha dhahiri",
+    "ordering": 173,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Maelezo",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili mitazamo katika insha za maelezo",
+    "ordering": 174,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Maelezo",
+    "objective": "By the end of the sub-strand, the learner should be able to kuandika insha ya maelezo akizingatia mtazamo mahususi",
+    "ordering": 175,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Maelezo",
+    "objective": "By the end of the sub-strand, the learner should be able to kufurahia kuandika insha za maelezo zinazoonyesha mitazamo mahususi",
+    "ordering": 176,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Maelezo",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya insha ya maelezo kuhusu hali",
+    "ordering": 177,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Maelezo",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vipengele vya insha ya maelezo kuhusu hali",
+    "ordering": 178,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Maelezo",
+    "objective": "By the end of the sub-strand, the learner should be able to kuandika insha ya maelezo kuhusu hali akizingatia vipengele vyake",
+    "ordering": 179,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Insha za Kubuni Maelezo",
+    "objective": "By the end of the sub-strand, the learner should be able to kufurahia kutunga insha za maelezo kuhusu hali",
+    "ordering": 180,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Barua Rasmi ya Kuomba Kazi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya barua rasmi ya kuomba kazi",
+    "ordering": 181,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Barua Rasmi ya Kuomba Kazi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vipengele vya barua rasmi ya kuomba kazi",
+    "ordering": 182,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Barua Rasmi ya Kuomba Kazi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuandika barua rasmi ya kuomba kazi akizingatia vipengele vyake",
+    "ordering": 183,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Barua Rasmi ya Kuomba Kazi",
+    "objective": "By the end of the sub-strand, the learner should be able to kujenga mazoea ya kuandika barua rasmi ya kuomba kazi ipasavyo",
+    "ordering": 184,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Hotuba ya Kushawishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya hotuba ya kushawishi ili kuitofautisha na aina nyingine za hotuba",
+    "ordering": 185,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Hotuba ya Kushawishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili vipengele vya kuzingatia katika uandishi wa hotuba ya kushawishi",
+    "ordering": 186,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Hotuba ya Kushawishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuandika hotuba ya kushawishi akizingatia vipengele vifaavyo",
+    "ordering": 187,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Hotuba ya Kushawishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia kuandika ipasavyo hotuba ya kushawishi",
+    "ordering": 188,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Kujibu Baruapepe",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili vipengele vya kuzingatia katika kujibu baruapepe",
+    "ordering": 189,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Kuandika",
+    "sub_strand": "Kujibu Baruapepe",
+    "objective": "By the end of the sub-strand, the learner should be able to kujibu baruapepe kwa kuzingatia vipengele vifaavyo",
+    "ordering": 190,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vihusishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vihusishi vya mahali na vya wakati katika matini",
+    "ordering": 191,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vihusishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia vihusishi vya mahali na vya wakati ipasavyo katika matini",
+    "ordering": 192,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vihusishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia matumizi yafaayo ya vihusishi vya mahali na vya wakati katika matini mbalimbali",
+    "ordering": 193,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vihusishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vihusishi vya -a unganifu na vya sababu katika matini",
+    "ordering": 194,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vihusishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia vihusishi vya -a unganifu na vya sababu ipasavyo katika matini",
+    "ordering": 195,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vihusishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia matumizi yafaayo ya vihusishi vya -a unganifu na vya sababu katika mawasiliano",
+    "ordering": 196,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vihusishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vihusishi vilinganishi na kihusishi na katika matini",
+    "ordering": 197,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vihusishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia vihusishi vilinganishi na kihusishi na ipasavyo katika matini",
+    "ordering": 198,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vihusishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia kutumia vihusishi vilinganishi na kihusishi na katika mawasiliano ya kila siku",
+    "ordering": 199,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Nyakati na Hali",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua -ki- ya masharti na -ka- ya kufuatana katika matini",
+    "ordering": 200,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Nyakati na Hali",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia -ki- ya masharti na -ka- ya kufuatana ipasavyo katika matini",
+    "ordering": 201,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Nyakati na Hali",
+    "objective": "By the end of the sub-strand, the learner should be able to kujenga mazoea ya kutumia ipasavyo -ki- ya masharti na -ka- ya kufuatana kwa vitendo ili kufanikisha mawasiliano",
+    "ordering": 202,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Hali za Masharti -nge- -ngali",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya hali ya masharti",
+    "ordering": 203,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Hali za Masharti -nge- -ngali",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua matumizi ya hali ya masharti ya -nge- na -ngali- katika matini",
+    "ordering": 204,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Hali za Masharti -nge- -ngali",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia hali ya masharti -nge- na -ngali- ipasavyo katika matini",
+    "ordering": 205,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Hali za Masharti -nge- -ngali",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia matumizi yafaayo ya hali ya masharti -nge- na -ngali- ili kukuza ufasaha wa lugha",
+    "ordering": 206,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vielezi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vielezi vya namna na vya wakati katika matini",
+    "ordering": 207,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vielezi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia vielezi vya namna na vya wakati ipasavyo katika matini",
+    "ordering": 208,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vielezi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia kutumia vielezi vya namna na vya wakati katika matini",
+    "ordering": 209,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vielezi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vielezi vya mahali na vya idadi katika matini",
+    "ordering": 210,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vielezi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia vielezi vya mahali na vya idadi ipasavyo katika matini",
+    "ordering": 211,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vielezi",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia kutumia vielezi vya mahali na vya idadi katika sentensi na vifungu",
+    "ordering": 212,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Ngeli na Upatanisho wa Kisarufi Ngeli ya",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua viambishi vya upatanisho wa kisarufi vya ngeli ya U-ZI na YA-YA katika sentensi",
+    "ordering": 213,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Ngeli na Upatanisho wa Kisarufi Ngeli ya",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua nomino za ngeli ya U-ZI na YA-YA katika matini",
+    "ordering": 214,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Ngeli na Upatanisho wa Kisarufi Ngeli ya",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia nomino za ngeli ya U-ZI na YA-YA katika matini kwa kuzingatia upatanisho ufaao wa kisarufi",
+    "ordering": 215,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Ngeli na Upatanisho wa Kisarufi Ngeli ya",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia upatanisho ufaao wa ngeli ya U-ZI na YA-YA ili kujenga ufasaha wa lugha",
+    "ordering": 216,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Ngeli na Upatanisho wa Kisarufi Ngeli ya",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua viambishi vya upatanisho wa kisarufi vya ngeli ya LI, KU na PA-KU-MU katika sentensi",
+    "ordering": 217,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Ngeli na Upatanisho wa Kisarufi Ngeli ya",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua nomino za ngeli ya LI, KU na PA-KU-MU katika matini",
+    "ordering": 218,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Ngeli na Upatanisho wa Kisarufi Ngeli ya",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia nomino za ngeli ya LI, KU na PA-KU-MU katika matini kwa kuzingatia upatanisho ufaao wa kisarufi",
+    "ordering": 219,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Ngeli na Upatanisho wa Kisarufi Ngeli ya",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia matumizi yafaayo ya upatanisho wa kisarufi wa ngeli ya LI, KU na PA-KU-MU katika",
+    "ordering": 220,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vinyume vya Vihusishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya vinyume vya vihusishi",
+    "ordering": 221,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vinyume vya Vihusishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vinyume vya vihusishi katika matini",
+    "ordering": 222,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vinyume vya Vihusishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia vinyume vya vihusishi ipasavyo katika matini",
+    "ordering": 223,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Vinyume vya Vihusishi",
+    "objective": "By the end of the sub-strand, the learner should be able to kujenga mazoea ya kutumia ipasavyo vinyume vya vihusishi",
+    "ordering": 224,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Aina za Sentensi Sentensi tata",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya sentensi tata ili kuitofautisha na aina nyingine za sentensi",
+    "ordering": 225,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Aina za Sentensi Sentensi tata",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua sentensi tata katika matini",
+    "ordering": 226,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Aina za Sentensi Sentensi tata",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchambua maana mbalimbali ya sentensi tata",
+    "ordering": 227,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Aina za Sentensi Sentensi tata",
+    "objective": "By the end of the sub-strand, the learner should be able to kujenga ujuzi wa kuchanganua maana mbalimbali katika sentensi tata ili kufasiri habari kikamilifu",
+    "ordering": 228,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Ukanushaji Hali ya masharti",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua ukanushaji wa hali ya masharti -nge-, -ngali-, na -ki- katika matini",
+    "ordering": 229,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Ukanushaji Hali ya masharti",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia hali ya ukanushaji wa hali ya masharti ya -nge-, -ngali- na -ki- ipasavyo katika matini",
+    "ordering": 230,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Ukanushaji Hali ya masharti",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchangamkia matumizi sahihi ya ukanushaji wa hali ya masharti ya -nge-, -ngali- na -ki- katika maisha ya kila siku",
+    "ordering": 231,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Udogo na Ukubwa wa Nomino",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua hali ya udogo na ukubwa katika nomino",
+    "ordering": 232,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Udogo na Ukubwa wa Nomino",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia nomino katika hali ya udogo na ukubwa ipasavyo katika matini",
+    "ordering": 233,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Usemi Halisi na Usemi wa Taarifa",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili kanuni za kubadilisha usemi halisi kuwa usemi wa taarifa",
+    "ordering": 234,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "Sarufi",
+    "sub_strand": "Usemi Halisi na Usemi wa Taarifa",
+    "objective": "By the end of the sub-strand, the learner should be able to kutumia usemi halisi na usemi wa taarifa ipasavyo katika matini",
+    "ordering": 235,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "MSHIKAMANO WA KIJAMII Mada Mada Ndogo",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza maana ya mawaidha ili kuipambanua",
+    "ordering": 236,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "MSHIKAMANO WA KIJAMII Mada Mada Ndogo",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili ujumbe na sifa za mawaidha ya kifasihi",
+    "ordering": 237,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "MSHIKAMANO WA KIJAMII Mada Mada Ndogo",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kueleza vipengele vya uwasilishaji wa mawaidha",
+    "ordering": 238,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "MSHIKAMANO WA KIJAMII Mada Mada Ndogo",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua washiriki katika mawaidha ya fasihi simulizi",
+    "ordering": 239,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "MSHIKAMANO WA KIJAMII Mada Mada Ndogo",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kuchambua sifa za washiriki katika mawaidha ya fasihi simulizi",
+    "ordering": 240,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "MSHIKAMANO WA KIJAMII Mada Mada Ndogo",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kuwasilisha mawaidha kwa kuzingatia vipengele vifaavyo vya uwasilishaji",
+    "ordering": 241,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "MSHIKAMANO WA KIJAMII Mada Mada Ndogo",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kutambua vipengele vya lugha vinavyotumika katika mawaidha",
+    "ordering": 242,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "MSHIKAMANO WA KIJAMII Mada Mada Ndogo",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili umuhimu wa vipengele vya lugha vinavyotumika katika mawaidha",
+    "ordering": 243,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "MSHIKAMANO WA KIJAMII Mada Mada Ndogo",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kujadili ishara zifaazo katika kutoa mawaidha",
+    "ordering": 244,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  },
+  {
+    "strand": "MSHIKAMANO WA KIJAMII Mada Mada Ndogo",
+    "sub_strand": "Mazungumzo Mawaidha",
+    "objective": "By the end of the sub-strand, the learner should be able to kutoa mawaidha kwa kuzingatia vipengele mbalimbali vya lugha ya mawaidha na ishara zifaazo",
+    "ordering": 245,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-9-designs/"
+  }
+]

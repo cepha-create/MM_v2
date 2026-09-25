@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.cache/
+*.log
+
+# Local secrets — never commit
+.env
+.env.*
+!.env.example
+
+# downloaded/derived data artifacts
+rag/data/cache/
+rag/data/grade7-integrated-science.json

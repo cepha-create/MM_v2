@@ -1,0 +1,765 @@
+[
+  {
+    "strand": "Numbers",
+    "sub_strand": "Integers",
+    "objective": "By the end of the sub-strand, the learner should be able to identify integers in different situations",
+    "ordering": 1,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Integers",
+    "objective": "By the end of the sub-strand, the learner should be able to represent integers on a number line in different situations",
+    "ordering": 2,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Integers",
+    "objective": "By the end of the sub-strand, the learner should be able to carry out operations of addition and subtraction integers on the number line in real life situations",
+    "ordering": 3,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Integers",
+    "objective": "By the end of the sub-strand, the learner should be able to use IT or print resources for learning more on integers and for skills development",
+    "ordering": 4,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Integers",
+    "objective": "By the end of the sub-strand, the learner should be able to reflect on use of integers in real-life situations",
+    "ordering": 5,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Fractions",
+    "objective": "By the end of the sub-strand, the learner should be able to work out reciprocal of fractions in different situations",
+    "ordering": 6,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Fractions",
+    "objective": "By the end of the sub-strand, the learner should be able to carry out combined operations on fractions in different situations",
+    "ordering": 7,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Fractions",
+    "objective": "By the end of the sub-strand, the learner should be able to promote use of fractions in real-life situations",
+    "ordering": 8,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to convert fractions to decimals in different situations",
+    "ordering": 9,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to identify recurring decimals in different situations",
+    "ordering": 10,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to convert recurring decimals into fractions in different situations",
+    "ordering": 11,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to round off a decimal number to a required number of decimal places in different situations",
+    "ordering": 12,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to express numbers to a required significant figures in real life situations",
+    "ordering": 13,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to express numbers in standard form in different situations",
+    "ordering": 14,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to carry out combined operations on decimals in different situations",
+    "ordering": 15,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to apply decimals to real-life situations",
+    "ordering": 16,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to use IT tools or other resources for learning more on decimals, and for enjoyment",
+    "ordering": 17,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Decimals",
+    "objective": "By the end of the sub-strand, the learner should be able to promote use of decimals in real- life situations. ● discuss and apply decimals to real life cases, ● play games of operations on decimals using IT tools or other materials",
+    "ordering": 18,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Squares and Square roots",
+    "objective": "By the end of the sub-strand, the learner should be able to work out the squares of numbers from tables in different situations",
+    "ordering": 19,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Squares and Square roots",
+    "objective": "By the end of the sub-strand, the learner should be able to work out the square roots of numbers from tables in different situations",
+    "ordering": 20,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Squares and Square roots",
+    "objective": "By the end of the sub-strand, the learner should be able to work out squares and square roots of numbers using a calculator in different situations",
+    "ordering": 21,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Squares and Square roots",
+    "objective": "By the end of the sub-strand, the learner should be able to enjoy using squares and square roots in real life situations",
+    "ordering": 22,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Rates, Ratio, Proportions and Percentages",
+    "objective": "By the end of the sub-strand, the learner should be able to identify rates in different situations",
+    "ordering": 23,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Rates, Ratio, Proportions and Percentages",
+    "objective": "By the end of the sub-strand, the learner should be able to work out rates in real-life situations",
+    "ordering": 24,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Rates, Ratio, Proportions and Percentages",
+    "objective": "By the end of the sub-strand, the learner should be able to express fractions as ratios in real-life situations",
+    "ordering": 25,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Rates, Ratio, Proportions and Percentages",
+    "objective": "By the end of the sub-strand, the learner should be able to compare two or more ratios in different situations",
+    "ordering": 26,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Rates, Ratio, Proportions and Percentages",
+    "objective": "By the end of the sub-strand, the learner should be able to divide quantities in given ratios in real-life situations",
+    "ordering": 27,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Rates, Ratio, Proportions and Percentages",
+    "objective": "By the end of the sub-strand, the learner should be able to work out ratios in different situations",
+    "ordering": 28,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Rates, Ratio, Proportions and Percentages",
+    "objective": "By the end of the sub-strand, the learner should be able to work out increase and decrease of quantities using ratios in real-life situations",
+    "ordering": 29,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Rates, Ratio, Proportions and Percentages",
+    "objective": "By the end of the sub-strand, the learner should be able to work out percentage change of given",
+    "ordering": 30,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Rates, Ratio, Proportions and Percentages",
+    "objective": "By the end of the sub-strand, the learner should be able to identify direct and indirect proportions in real-life situations",
+    "ordering": 31,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Rates, Ratio, Proportions and Percentages",
+    "objective": "By the end of the sub-strand, the learner should be able to work out direct and indirect proportions in real-life situations",
+    "ordering": 32,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Numbers",
+    "sub_strand": "Rates, Ratio, Proportions and Percentages",
+    "objective": "By the end of the sub-strand, the learner should be able to promote use of ratios and proportions in real life. • use IT devices or other materials to explore percentage change, • role-play shopping activities to show and determine direct relationships and use any other activities, • use hourglass to show and determine indirect relationships and use any other activities, • watch videos on ratios and proportions as used in daily activities",
+    "ordering": 33,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Algebra",
+    "sub_strand": "Algebraic Expressions",
+    "objective": "By the end of the sub-strand, the learner should be able to factorise algebraic expressions in different situations",
+    "ordering": 34,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Algebra",
+    "sub_strand": "Algebraic Expressions",
+    "objective": "By the end of the sub-strand, the learner should be able to simplify algebraic fractions in different situations",
+    "ordering": 35,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Algebra",
+    "sub_strand": "Algebraic Expressions",
+    "objective": "By the end of the sub-strand, the learner should be able to evaluate algebraic expressions by substituting numerical values in different situations",
+    "ordering": 36,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Algebra",
+    "sub_strand": "Algebraic Expressions",
+    "objective": "By the end of the sub-strand, the learner should be able to enjoy using algebraic expressions in real life situations",
+    "ordering": 37,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Algebra",
+    "sub_strand": "Linear Equations",
+    "objective": "By the end of the sub-strand, the learner should be able to form linear equations in two unknowns in real-life situations",
+    "ordering": 38,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Algebra",
+    "sub_strand": "Linear Equations",
+    "objective": "By the end of the sub-strand, the learner should be able to solve linear equations in two unknowns by substitution method in real-life situations",
+    "ordering": 39,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Algebra",
+    "sub_strand": "Linear Equations",
+    "objective": "By the end of the sub-strand, the learner should be able to solve linear equations in two unknowns by elimination method in real-life situations",
+    "ordering": 40,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Algebra",
+    "sub_strand": "Linear Equations",
+    "objective": "By the end of the sub-strand, the learner should be able to apply linear equations in two unknowns in real-life situations",
+    "ordering": 41,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Algebra",
+    "sub_strand": "Linear Equations",
+    "objective": "By the end of the sub-strand, the learner should be able to recognise use of linear equations in real life",
+    "ordering": 42,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Circles",
+    "objective": "By the end of the sub-strand, the learner should be able to work out the circumference of a circle in real-life situations",
+    "ordering": 43,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Circles",
+    "objective": "By the end of the sub-strand, the learner should be able to work out the length of an Arc of a circle in different situations",
+    "ordering": 44,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Circles",
+    "objective": "By the end of the sub-strand, the learner should be able to calculate the perimeter of a sector of a circle in different situations",
+    "ordering": 45,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Circles",
+    "objective": "By the end of the sub-strand, the learner should be able to promote use of circles in real-life situations",
+    "ordering": 46,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Area",
+    "objective": "By the end of the sub-strand, the learner should be able to calculate the area of circles in different situations",
+    "ordering": 47,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Area",
+    "objective": "By the end of the sub-strand, the learner should be able to work out the area of a sector of a circle in different situations",
+    "ordering": 48,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Area",
+    "objective": "By the end of the sub-strand, the learner should be able to work out the surface area of cubes and cuboids in real-life situations",
+    "ordering": 49,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Area",
+    "objective": "By the end of the sub-strand, the learner should be able to work out the surface area of a cylinders in real-life situations",
+    "ordering": 50,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Area",
+    "objective": "By the end of the sub-strand, the learner should be able to determine the surface area of a triangular prism in different situations",
+    "ordering": 51,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Area",
+    "objective": "By the end of the sub-strand, the learner should be able to work out the area of irregular shapes using",
+    "ordering": 52,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Area",
+    "objective": "By the end of the sub-strand, the learner should be able to use IT tools and other materials for learning more on area, and for enjoyment",
+    "ordering": 53,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Area",
+    "objective": "By the end of the sub-strand, the learner should be able to recognise use of length in real-life situations. given cubes, cuboids and cylinders, • use models to find the surface area of triangular prisms, • draw irregular shapes, for example the palm of hands, feet or leaves and trace on square grid to estimate the area, • watch videos on models of cubes, cuboid, cylinders and prisms and how to find the surface area",
+    "ordering": 54,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Money",
+    "objective": "By the end of the sub-strand, the learner should be able to identify interest and principal in real-life situations",
+    "ordering": 55,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Money",
+    "objective": "By the end of the sub-strand, the learner should be able to calculate simple interest in real-life situations",
+    "ordering": 56,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Money",
+    "objective": "By the end of the sub-strand, the learner should be able to calculate compound interest per annum step by step up to three years in real-life situations",
+    "ordering": 57,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Money",
+    "objective": "By the end of the sub-strand, the learner should be able to work out appreciation and depreciation per annum step by step up to three years in different situations",
+    "ordering": 58,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Money",
+    "objective": "By the end of the sub-strand, the learner should be able to work out hire purchase in real-life situations",
+    "ordering": 59,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Measurements",
+    "sub_strand": "Money",
+    "objective": "By the end of the sub-strand, the learner should be able to use calculators to carry out operations related to money",
+    "ordering": 60,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Geometrical Constructions",
+    "objective": "By the end of the sub-strand, the learner should be able to construct parallel and perpendicular lines in different situations",
+    "ordering": 61,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Geometrical Constructions",
+    "objective": "By the end of the sub-strand, the learner should be able to divide a line proportionally in different situations",
+    "ordering": 62,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Geometrical Constructions",
+    "objective": "By the end of the sub-strand, the learner should be able to identify angle properties of polygons in different situations",
+    "ordering": 63,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Geometrical Constructions",
+    "objective": "By the end of the sub-strand, the learner should be able to construct regular polygons up to a hexagon in different situations",
+    "ordering": 64,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Geometrical Constructions",
+    "objective": "By the end of the sub-strand, the learner should be able to construct irregular polygons up to a hexagon in different situations",
+    "ordering": 65,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Geometrical Constructions",
+    "objective": "By the end of the sub-strand, the learner should be able to construct circles passing through the vertices of a",
+    "ordering": 66,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Geometrical Constructions",
+    "objective": "By the end of the sub-strand, the learner should be able to construct circles touching the sides of the triangle in different situations",
+    "ordering": 67,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Geometrical Constructions",
+    "objective": "By the end of the sub-strand, the learner should be able to admire geometric patterns in objects and substances in real life. • practice constructing circles passing through vertices of given triangles, • practice constructing circles touching sides of given triangles, • watch videos on how to construct polygons and use different construction software, • use IT devices or other resources to create patterns using circles touching sides of triangles or polygons",
+    "ordering": 68,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Coordinates and graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to draw a labelled cartesian plane on different learning materials",
+    "ordering": 69,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Coordinates and graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to identify points on the cartesian plane in different situations",
+    "ordering": 70,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Coordinates and graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to plot points on the cartesian plane in different situations",
+    "ordering": 71,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Coordinates and graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to generate a table of values for a linear equation in different situations",
+    "ordering": 72,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Coordinates and graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to determine an appropriate scale for a linear equation on the cartesian plane in different situations",
+    "ordering": 73,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Coordinates and graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to draw a linear graph from table of values on cartesian plane in different situations",
+    "ordering": 74,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Coordinates and graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to solve simultaneous linear equations graphically in different situations",
+    "ordering": 75,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Coordinates and graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to apply simultaneous equations in real-life situations",
+    "ordering": 76,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Coordinates and graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to use IT or other resources to learn more on coordinates and graphs",
+    "ordering": 77,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Coordinates and graphs",
+    "objective": "By the end of the sub-strand, the learner should be able to reflect on the use of graphs in real life. graphs, read the point of intersection as solution for the equations, • discuss and form simultaneous equations from statements and solve the equations using graphs, • use IT graphing tools to create linear graphs or use other materials to practice drawing linear graphs",
+    "ordering": 78,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Scale Drawing",
+    "objective": "By the end of the sub-strand, the learner should be able to represent length to a given scale in different situations",
+    "ordering": 79,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Scale Drawing",
+    "objective": "By the end of the sub-strand, the learner should be able to convert actual length to scale length in real-life situations",
+    "ordering": 80,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Scale Drawing",
+    "objective": "By the end of the sub-strand, the learner should be able to convert scale length to actual length in real-life situations",
+    "ordering": 81,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Scale Drawing",
+    "objective": "By the end of the sub-strand, the learner should be able to interpret linear scales in statement form in different situations",
+    "ordering": 82,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Scale Drawing",
+    "objective": "By the end of the sub-strand, the learner should be able to write linear scales in statement form in different situations",
+    "ordering": 83,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Scale Drawing",
+    "objective": "By the end of the sub-strand, the learner should be able to interpret linear scales in ratio form in different situations",
+    "ordering": 84,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Scale Drawing",
+    "objective": "By the end of the sub-strand, the learner should be able to write linear scales in ratio form in different situations",
+    "ordering": 85,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Scale Drawing",
+    "objective": "By the end of the sub-strand, the learner should be able to convert linear scale from statement form to ratio",
+    "ordering": 86,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Scale Drawing",
+    "objective": "By the end of the sub-strand, the learner should be able to make scale drawings in different situations",
+    "ordering": 87,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Scale Drawing",
+    "objective": "By the end of the sub-strand, the learner should be able to apply scale drawing in real life situations",
+    "ordering": 88,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Scale Drawing",
+    "objective": "By the end of the sub-strand, the learner should be able to recognise the use of scale drawing in maps. materials using appropriate scale, • use ICT devices to display the maps and use the zoom functions to demonstrate scale, • Use maps to demonstrate scale and locate places",
+    "ordering": 89,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Common Solids",
+    "objective": "By the end of the sub-strand, the learner should be able to identify common solids from the environment",
+    "ordering": 90,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Common Solids",
+    "objective": "By the end of the sub-strand, the learner should be able to sketch nets of cubes, cuboids, cylinders, pyramids and cones in different situations",
+    "ordering": 91,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Common Solids",
+    "objective": "By the end of the sub-strand, the learner should be able to work out surface area of the solids from nets of solids in different situations",
+    "ordering": 92,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Common Solids",
+    "objective": "By the end of the sub-strand, the learner should be able to determine the distance between two points on the surface of a solid in different situations",
+    "ordering": 93,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Common Solids",
+    "objective": "By the end of the sub-strand, the learner should be able to make models of hollow and compact solids for skills development",
+    "ordering": 94,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Geometry",
+    "sub_strand": "Common Solids",
+    "objective": "By the end of the sub-strand, the learner should be able to promote the use of common solids in real- life situations. be of cubes, cuboids or cylinders, • use IT devices to watch videos on common solids, nets and draw the solids and nets, • use other resources to trace or draw nets of solids, • carry out a project in ethnomath; for example, how pots were moulded and decorated in African culture",
+    "ordering": 95,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Data Representation and Interpretation",
+    "objective": "By the end of the sub-strand, the learner should be able to draw bar graphs of data from real-life situations",
+    "ordering": 96,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Data Representation and Interpretation",
+    "objective": "By the end of the sub-strand, the learner should be able to interpret bar graphs of data from real-life situations",
+    "ordering": 97,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Data Representation and Interpretation",
+    "objective": "By the end of the sub-strand, the learner should be able to draw line graphs of given data from real-life situations",
+    "ordering": 98,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Data Representation and Interpretation",
+    "objective": "By the end of the sub-strand, the learner should be able to interpret line graphs of data from real-life situations",
+    "ordering": 99,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Data Representation and Interpretation",
+    "objective": "By the end of the sub-strand, the learner should be able to identify the mode of a set of discrete data from real-life situations",
+    "ordering": 100,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Data Representation and Interpretation",
+    "objective": "By the end of the sub-strand, the learner should be able to calculate the mean of a set of discrete data from real-life situations",
+    "ordering": 101,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Data Representation and Interpretation",
+    "objective": "By the end of the sub-strand, the learner should be able to determine the median of a set of discrete data from real-life situations",
+    "ordering": 102,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Probability",
+    "objective": "By the end of the sub-strand, the learner should be able to identify events involving chance in real-life situations",
+    "ordering": 103,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Probability",
+    "objective": "By the end of the sub-strand, the learner should be able to perform chance experiments in different situations",
+    "ordering": 104,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Probability",
+    "objective": "By the end of the sub-strand, the learner should be able to write the experimental probability outcomes in different situations",
+    "ordering": 105,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Probability",
+    "objective": "By the end of the sub-strand, the learner should be able to express the probability outcomes in fractions in different situations",
+    "ordering": 106,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Probability",
+    "objective": "By the end of the sub-strand, the learner should be able to express the probability outcomes in decimals or percentages in different situations",
+    "ordering": 107,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Probability",
+    "objective": "By the end of the sub-strand, the learner should be able to use IT and other materials to play games involving probability",
+    "ordering": 108,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  },
+  {
+    "strand": "Data Handling and Probability",
+    "sub_strand": "Probability",
+    "objective": "By the end of the sub-strand, the learner should be able to recognise that there are events that happen by chance in real life situations",
+    "ordering": 109,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-8-designs/"
+  }
+]

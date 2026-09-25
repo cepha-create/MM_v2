@@ -1,0 +1,534 @@
+[
+  {
+    "strand": "Foundations of Creative Arts and Sports",
+    "sub_strand": "Introduction to Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to describe categories of Creative Arts and Sports",
+    "ordering": 1,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Foundations of Creative Arts and Sports",
+    "sub_strand": "Introduction to Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to outline the relationships among the categories of Creative Arts and Sports",
+    "ordering": 2,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Foundations of Creative Arts and Sports",
+    "sub_strand": "Introduction to Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to make a collage on the categories of the Creative Arts and Sports",
+    "ordering": 3,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Foundations of Creative Arts and Sports",
+    "sub_strand": "Introduction to Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate the categories of Creative Arts and Sports",
+    "ordering": 4,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Foundations of Creative Arts and Sports",
+    "sub_strand": "Components of Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to describe elements of a story",
+    "ordering": 5,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Foundations of Creative Arts and Sports",
+    "sub_strand": "Components of Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to perform activities demonstrating the components of fitness",
+    "ordering": 6,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Foundations of Creative Arts and Sports",
+    "sub_strand": "Components of Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to write note values on a treble staff",
+    "ordering": 7,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Foundations of Creative Arts and Sports",
+    "sub_strand": "Components of Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to name pitches on treble staff",
+    "ordering": 8,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Foundations of Creative Arts and Sports",
+    "sub_strand": "Components of Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to group music notes in 2 4 time",
+    "ordering": 9,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Foundations of Creative Arts and Sports",
+    "sub_strand": "Components of Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate the components of Creative Arts and Sports",
+    "ordering": 10,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Drawing and Painting",
+    "objective": "By the end of the sub-strand, the learner should be able to explain balance in a picture",
+    "ordering": 11,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Drawing and Painting",
+    "objective": "By the end of the sub-strand, the learner should be able to draw a picture to apply balance",
+    "ordering": 12,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Drawing and Painting",
+    "objective": "By the end of the sub-strand, the learner should be able to analyse cool and warm colours for colour temperature",
+    "ordering": 13,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Drawing and Painting",
+    "objective": "By the end of the sub-strand, the learner should be able to paint a scenery based on colour temperature",
+    "ordering": 14,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Drawing and Painting",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate own and others' pictorial composition",
+    "ordering": 15,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Rhythm",
+    "objective": "By the end of the sub-strand, the learner should be able to outline factors to consider in creating a rhythmic pattern in simple time",
+    "ordering": 16,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Rhythm",
+    "objective": "By the end of the sub-strand, the learner should be able to compose a four- bar rhythmic pattern in 2 4 time",
+    "ordering": 17,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Rhythm",
+    "objective": "By the end of the sub-strand, the learner should be able to write rhythmic patterns in 2 4 on monotone from dictation",
+    "ordering": 18,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Rhythm",
+    "objective": "By the end of the sub-strand, the learner should be able to sight read rhythmic patterns on monotone",
+    "ordering": 19,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Rhythm",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate rhythmic patterns created by self and others",
+    "ordering": 20,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Javelin and Sculpture",
+    "objective": "By the end of the sub-strand, the learner should be able to identify materials for carving in sculpture",
+    "ordering": 21,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Javelin and Sculpture",
+    "objective": "By the end of the sub-strand, the learner should be able to carve a javelin according to the right specification",
+    "ordering": 22,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Javelin and Sculpture",
+    "objective": "By the end of the sub-strand, the learner should be able to decorate the javelin using appropriate techniques",
+    "ordering": 23,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Javelin and Sculpture",
+    "objective": "By the end of the sub-strand, the learner should be able to perform a javelin throw following the throwing phases",
+    "ordering": 24,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Javelin and Sculpture",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate each other's carved javelin and effort in throwing the javelin",
+    "ordering": 25,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Melody",
+    "objective": "By the end of the sub-strand, the learner should be able to outline the qualities of a good melody",
+    "ordering": 26,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Melody",
+    "objective": "By the end of the sub-strand, the learner should be able to compose a four-bar melody in C major",
+    "ordering": 27,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Melody",
+    "objective": "By the end of the sub-strand, the learner should be able to perform created pieces of music in C major",
+    "ordering": 28,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Melody",
+    "objective": "By the end of the sub-strand, the learner should be able to enjoy creating melodies in C major",
+    "ordering": 29,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Handball",
+    "objective": "By the end of the sub-strand, the learner should be able to describe passing, dribbling and jump shot in Handball game",
+    "ordering": 30,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Handball",
+    "objective": "By the end of the sub-strand, the learner should be able to perform the passing skills in Handball",
+    "ordering": 31,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Handball",
+    "objective": "By the end of the sub-strand, the learner should be able to execute dribbling in Handball for skill acquisition",
+    "ordering": 32,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Handball",
+    "objective": "By the end of the sub-strand, the learner should be able to execute jump shot in Handball for enjoyment",
+    "ordering": 33,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Handball",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate each other's efforts in playing Handball game",
+    "ordering": 34,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Descant Recorder",
+    "objective": "By the end of the sub-strand, the learner should be able to outline factors to consider in interpreting melodies on staff notation",
+    "ordering": 35,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Descant Recorder",
+    "objective": "By the end of the sub-strand, the learner should be able to sight read simple melodies on descant recorder from staff notation",
+    "ordering": 36,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Descant Recorder",
+    "objective": "By the end of the sub-strand, the learner should be able to play a piece in C major on a descant recorder",
+    "ordering": 37,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Descant Recorder",
+    "objective": "By the end of the sub-strand, the learner should be able to perform simple melodies on a descant recorder observing performance directions",
+    "ordering": 38,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Descant Recorder",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate playing music in C major on the descant recorder",
+    "ordering": 39,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Storytelling and Animation",
+    "objective": "By the end of the sub-strand, the learner should be able to describe techniques used in storytelling",
+    "ordering": 40,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Storytelling and Animation",
+    "objective": "By the end of the sub-strand, the learner should be able to explain qualities of a good flipbook",
+    "ordering": 41,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Storytelling and Animation",
+    "objective": "By the end of the sub-strand, the learner should be able to compose a 3 to 5- minute story addressing an issue in society",
+    "ordering": 42,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Storytelling and Animation",
+    "objective": "By the end of the sub-strand, the learner should be able to create a flipbook animation for storytelling",
+    "ordering": 43,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Storytelling and Animation",
+    "objective": "By the end of the sub-strand, the learner should be able to perform a 3 to 5- minute story before an audience",
+    "ordering": 44,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Storytelling and Animation",
+    "objective": "By the end of the sub-strand, the learner should be able to realise storytelling as a means of communication",
+    "ordering": 45,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Storytelling and Animation",
+    "objective": "By the end of the sub-strand, the learner should be able to positioning 1. How can storytelling be made interesting? 2. How can flip book animation be used in storytelling? 20 of objects on subsequent pages, creativity (storyline), • finish and present the flip book with focus on: craftsmanship in use of materials and tools, - collating the papers, binding of papers (using string/stapling, • riffle the flip book by emphasising on; frequency of image(",
+    "ordering": 46,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Storytelling and Animation",
+    "objective": "By the end of the sub-strand, the learner should be able to speed of flick per second to animate the story, • perform a vocal and physical warm up exercises in readiness for storytelling, • rehearse the short story for performance, • perform a short story to an audience, • record the narration and avail it on a digital platform",
+    "ordering": 47,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Football",
+    "objective": "By the end of the sub-strand, the learner should be able to execute trapping skill in football",
+    "ordering": 48,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Football",
+    "objective": "By the end of the sub-strand, the learner should be able to perform dribbling skill in football",
+    "ordering": 49,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Football",
+    "objective": "By the end of the sub-strand, the learner should be able to execute shooting skill in football",
+    "ordering": 50,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Football",
+    "objective": "By the end of the sub-strand, the learner should be able to make improvised crayons for drawing",
+    "ordering": 51,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Football",
+    "objective": "By the end of the sub-strand, the learner should be able to create a pictorial composition using crayon etching inspired by football game",
+    "ordering": 52,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Football",
+    "objective": "By the end of the sub-strand, the learner should be able to value team effort in a football game and crayon etched drawing",
+    "ordering": 53,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Kenyan Folk Songs",
+    "objective": "By the end of the sub-strand, the learner should be able to classify folk songs in Kenyan communities",
+    "ordering": 54,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Kenyan Folk Songs",
+    "objective": "By the end of the sub-strand, the learner should be able to perform a folksong from a Kenyan community with appropriate techniques",
+    "ordering": 55,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Kenyan Folk Songs",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate folk songs performance as means of cultural preservation",
+    "ordering": 56,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Indigenous Kenyan Craft - Beadwork",
+    "objective": "By the end of the sub-strand, the learner should be able to discuss function of jewellery in Kenyan communities",
+    "ordering": 57,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Indigenous Kenyan Craft - Beadwork",
+    "objective": "By the end of the sub-strand, the learner should be able to identify materials for beadwork in the local environment",
+    "ordering": 58,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Indigenous Kenyan Craft - Beadwork",
+    "objective": "By the end of the sub-strand, the learner should be able to make beaded jewellery inspired by patriotism for Kenya",
+    "ordering": 59,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Indigenous Kenyan Craft - Beadwork",
+    "objective": "By the end of the sub-strand, the learner should be able to sing a patriotic song adorned in beaded jewellery inspired by patriotism",
+    "ordering": 60,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Indigenous Kenyan Craft - Beadwork",
+    "objective": "By the end of the sub-strand, the learner should be able to recognise beadwork as an indigenous Kenyan craft",
+    "ordering": 61,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Swimming",
+    "objective": "By the end of the sub-strand, the learner should be able to describe different ways of water entry in a pool",
+    "ordering": 62,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Swimming",
+    "objective": "By the end of the sub-strand, the learner should be able to perform a crouch dive into the swimming pool",
+    "ordering": 63,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Swimming",
+    "objective": "By the end of the sub-strand, the learner should be able to execute a water entry skill using a pencil dive",
+    "ordering": 64,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Swimming",
+    "objective": "By the end of the sub-strand, the learner should be able to perform backstroke skill in swimming for skill development",
+    "ordering": 65,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Swimming",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate own and others’ effort in executing backstroke skill. • demonstrate flutter kicks, arm action and breathing while in supine position, • practise backstroke focusing on coordination, • observe each other’s performance and give feedback on the execution of the backstroke skill",
+    "ordering": 66,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Kenyan Indigenous Games (Optional)",
+    "objective": "By the end of the sub-strand, the learner should be able to identify types of indigenous rope games played in Kenya",
+    "ordering": 67,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Kenyan Indigenous Games (Optional)",
+    "objective": "By the end of the sub-strand, the learner should be able to perform different indigenous rope games for skill acquisition",
+    "ordering": 68,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Kenyan Indigenous Games (Optional)",
+    "objective": "By the end of the sub-strand, the learner should be able to perform indigenous rope skipping to a musical rhythm for enjoyment",
+    "ordering": 69,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Creating and Performing",
+    "sub_strand": "Kenyan Indigenous Games (Optional)",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate the role played by indigenous rope skipping games for fitness and health",
+    "ordering": 70,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Appreciation in Creative Arts and Sports",
+    "sub_strand": "Analysis of Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to examine the spirit of sports values for clean sports",
+    "ordering": 71,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Appreciation in Creative Arts and Sports",
+    "sub_strand": "Analysis of Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to analyse a folk song from a Kenyan community",
+    "ordering": 72,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Appreciation in Creative Arts and Sports",
+    "sub_strand": "Analysis of Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to analyse a storytelling performance",
+    "ordering": 73,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Appreciation in Creative Arts and Sports",
+    "sub_strand": "Analysis of Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to make portfolio for showcase",
+    "ordering": 74,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Appreciation in Creative Arts and Sports",
+    "sub_strand": "Analysis of Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to appreciate the role of analysis in Creative Arts and Sports",
+    "ordering": 75,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  },
+  {
+    "strand": "Appreciation in Creative Arts and Sports",
+    "sub_strand": "Analysis of Creative Arts and Sports",
+    "objective": "By the end of the sub-strand, the learner should be able to use of voice, use of body, use of costume and props, audience involvement, time management, • source recyclable material for making a working portfolio, • create an A3 portfolio and label it, Why do we analyse Creative Arts and Sports work? 38 ● Storytelling analysis ● Portfolio; measuring, cutting, folding, • decorate the portfolio with found object",
+    "ordering": 76,
+    "source_url": "https://kicd.ac.ke/cbc-materials/curriculum-designs/grade-7-designs/"
+  }
+]
