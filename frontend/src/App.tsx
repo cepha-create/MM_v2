@@ -7,6 +7,7 @@ import LearnScreen from "./components/LearnScreen";
 import QuizScreen from "./components/QuizScreen";
 import UploadsScreen from "./components/UploadsScreen";
 import ServiceUnavailable from "./components/ServiceUnavailable";
+import OfflineScreen from "./components/OfflineScreen";
 import DesktopShell from "./layouts/DesktopShell";
 import { UserProvider } from "./lib/userContext";
 import { supabase } from "./lib/supabase";
@@ -18,7 +19,22 @@ type AppStatus = "loading" | "guest" | "app" | "suspended";
 
 export default function App() {
   const [status, setStatus] = useState<AppStatus>("loading");
+  const [isOnline, setIsOnline] = useState<boolean>(
+    typeof navigator !== "undefined" ? navigator.onLine : true,
+  );
   const navigate = useNavigate();
+
+  // ---- Track connectivity: show the offline screen whenever the browser reports it ----
+  useEffect(() => {
+    const goOnline = () => setIsOnline(true);
+    const goOffline = () => setIsOnline(false);
+    window.addEventListener("online", goOnline);
+    window.addEventListener("offline", goOffline);
+    return () => {
+      window.removeEventListener("online", goOnline);
+      window.removeEventListener("offline", goOffline);
+    };
+  }, []);
 
   // ---- Boot: restore session, check subscription, wire global handler ----
   useEffect(() => {
@@ -96,6 +112,10 @@ export default function App() {
     setStatus("guest");
     navigate("/login");
   };
+
+  if (!isOnline) {
+    return <OfflineScreen onRetry={() => window.location.reload()} />;
+  }
 
   if (status === "loading") {
     return <AppLoadingScreen />;
