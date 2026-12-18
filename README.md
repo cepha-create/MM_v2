@@ -173,4 +173,10 @@ Edge Functions and migrations are deployed from the Supabase CLI (`supabase func
 
 ## License
 
-_Choose a license (for example MIT) and add a `LICENSE` file, or state that the code is proprietary._
+## License
+
+Copyright (c) 2026 Cephas. All rights reserved.
+
+This source code is published for viewing and portfolio purposes. You may not copy, modify, distribute, or use it commercially without written permission. To ask about permission or licensing, contact prooflinehq@gmail.com
+
+Curriculum notes and other third-party content used by the app are not included and remain the property of their owners.
